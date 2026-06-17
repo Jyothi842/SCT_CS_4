@@ -1,0 +1,10 @@
+A[20:38:24] Key Pressed: A
+B[20:38:25] Key Pressed: B
+C[20:38:26] Key Pressed: C
+1[20:38:27] Key Pressed: 1
+2[20:38:28] Key Pressed: 2
+3[20:38:29] Key Pressed: 3
+ [20:38:30] Key Pressed: space
+
+[20:38:32] Key Pressed: Return[20:38:33] Key Pressed: BackSpace
+
